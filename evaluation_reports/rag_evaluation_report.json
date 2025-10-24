@@ -1,0 +1,84 @@
+{
+  "evaluation_summary": {
+    "total_questions": 5,
+    "average_metrics": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9,
+      "context_precision": 0.5,
+      "response_time_ms": 4261.903429031372
+    },
+    "quality_assessment": {
+      "faithfulness_level": "Excellent",
+      "answer_relevancy_level": "Excellent",
+      "context_precision_level": "Fair"
+    }
+  },
+  "detailed_results": [
+    {
+      "question": "Quy định về học phí của trường được đề cập thế nào?",
+      "retrieved_docs_count": 5,
+      "generated_answer": "Quy định về học phí của Trường đại học Mỏ - Địa Chất được thông báo trước mỗi học kỳ cùng với lịch trình học, danh sách học phần, đề cương chi tiết và lịch đóng học phí. Nếu lớp học phần không đủ số lượng sinh viên đăng ký, lớp sẽ bị hủy hoặc sinh viên phải đóng học phí cao hơn để bù chi phí tổ chức lớp. Sinh viên có thể được chuyển sang lớp khác nếu có đề nghị và điều kiện phù hợp [doc#17, doc#21].\n\nNguồn: [doc#17], [doc#52], [doc#27], [doc#6], [doc#21]",
+      "ground_truth": null,
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "mrr": 0.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.5,
+      "response_time_ms": 5764.009952545166
+    },
+    {
+      "question": "Điều kiện để được xét học bổng khuyến học là gì?",
+      "retrieved_docs_count": 5,
+      "generated_answer": "Xin lỗi, tôi không tìm thấy thông tin về điều kiện xét học bổng khuyến học trong các văn bản quy định của trường được cung cấp.\n\nNguồn: [doc#28], [doc#24], [doc#30], [doc#26], [doc#40]",
+      "ground_truth": null,
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "mrr": 0.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5,
+      "context_precision": 0.0,
+      "response_time_ms": 2396.573066711426
+    },
+    {
+      "question": "Thủ tục đăng ký học phần hoặc chương trình thứ hai ra sao?",
+      "retrieved_docs_count": 5,
+      "generated_answer": "Thủ tục đăng ký học chương trình thứ hai như sau: Sinh viên nộp đơn xin học chương trình thứ hai trước 2 tuần khi kết thúc học kỳ (năm học trước hoặc học kỳ 1) để bắt đầu học từ học kỳ tiếp theo. Phòng Đào tạo Đại học (ĐTĐH) sẽ thông báo kết quả vào tuần đầu của học kỳ mới. Sau khi có Quyết định của Hiệu trưởng, phòng ĐTĐH hỗ trợ sinh viên đăng ký môn học cho học kỳ đầu tiên; các học kỳ sau sinh viên tự đăng ký như bình thường [doc#28, doc#29].\n\nNguồn: [doc#28], [doc#29], [doc#17], [doc#20], [doc#22]",
+      "ground_truth": null,
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "mrr": 0.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.5,
+      "response_time_ms": 4596.959590911865
+    },
+    {
+      "question": "Quy định về thi lại và học lại đối với sinh viên thế nào?",
+      "retrieved_docs_count": 5,
+      "generated_answer": "Quy định về thi lại và học lại đối với sinh viên như sau:\n- Sinh viên có điểm học phần C, D+, D hoặc không bị buộc thôi học có thể đăng ký học lại để cải thiện điểm.\n- Sinh viên có học phần bắt buộc bị điểm F phải học lại cho đến khi đạt điểm tích lũy.\n- Học phần tự chọn bị điểm F có thể học lại hoặc đổi sang học phần tương đương.\n- Điểm thi chính thức được lấy theo điểm cao nhất trong các lần học.\n- Việc đăng ký học lại thực hiện như đăng ký học phần lần đầu.\n- Nếu học phần bắt buộc không còn mở lớp, có thể đề nghị học học phần thay thế.\n(Nguồn: [doc#22])\n\nNguồn: [doc#27], [doc#50], [doc#22], [doc#23], [doc#35]",
+      "ground_truth": null,
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "mrr": 0.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.5,
+      "response_time_ms": 3484.0900897979736
+    },
+    {
+      "question": "Điều kiện để sinh viên được xét tốt nghiệp?",
+      "retrieved_docs_count": 5,
+      "generated_answer": "Sinh viên được xét tốt nghiệp khi đáp ứng các điều kiện sau: không bị truy cứu trách nhiệm hình sự hoặc không bị kỷ luật đình chỉ học tập; tích lũy đủ số học phần và khối lượng chương trình đào tạo; điểm trung bình tích lũy toàn khóa từ 2,0 trở lên; thỏa mãn yêu cầu kết quả học tập nhóm học phần ngành và các điều kiện khác do Hiệu trưởng quy định; có chứng chỉ giáo dục quốc phòng - an ninh và hoàn thành học phần giáo dục thể chất; đạt chuẩn đầu ra ngoại ngữ và công nghệ thông tin theo quy định của Trường [doc#47].\n\nNguồn: [doc#47], [doc#27], [doc#48], [doc#50], [doc#28]",
+      "ground_truth": null,
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "mrr": 0.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "response_time_ms": 5067.88444519043
+    }
+  ],
+  "timestamp": "2025-09-30T17:37:38.408164"
+}

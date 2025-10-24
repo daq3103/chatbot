@@ -1,14 +1,13 @@
-import re
 import json
+import re
 from pathlib import Path
-from typing import List, Dict, Tuple
+from typing import Dict, List, Tuple
 
 import pandas as pd
 import PyPDF2
 
 
-ARTICLE_PATTERN = re.compile(r"(?=^Điều\s+\d+\.?$)", re.MULTILINE)
-CHAPTER_SPLIT = r"\n(?=Chương\s+[IVXLC]+)"
+CHAPTER_SPLIT = r"\n(?=Chương\s+[IVXLC]+)" # Pattern để tách các chương trong văn bản 
 
 
 class Chunker:
@@ -44,7 +43,7 @@ class Chunker:
         return text.strip()
 
     @staticmethod
-    def split_articles(chapter_text: str) -> List[Dict[str, str]]:
+    def split_articles(chapter_text: str) -> List[Dict[str, str]]: 
         parts = re.split(r"(?=^Điều\s+\d+\.?\s*.*$)", chapter_text, flags=re.MULTILINE)
         articles = []
         for seg in parts:
@@ -59,7 +58,9 @@ class Chunker:
                 art_title = m.group(2).strip()
             else:
                 art_no, art_title = "?", header
-            articles.append({"article_no": art_no, "article_title": art_title, "body": body})
+            articles.append(
+                {"article_no": art_no, "article_title": art_title, "body": body}
+            )
         return articles
 
     @staticmethod
@@ -76,7 +77,7 @@ class Chunker:
             start = max(0, end - overlap)
         return chunks
 
-    def run(self) -> Tuple[Path, Path, int]:
+    def run(self) -> Path:
         if not self.pdf_file.exists():
             raise FileNotFoundError(f"Không tìm thấy file PDF: {self.pdf_file}")
 
@@ -87,40 +88,34 @@ class Chunker:
         rows = []
         chunk_id = 1
 
-        for ch in chapters:
+        for ch in chapters: 
             if not ch.strip():
                 continue
             articles = self.split_articles(ch)
             for art in articles:
                 if not art["body"]:
                     continue
-                for chunk in self.sliding_window_chunks(art["body"], self.max_chars, self.overlap):
+                for chunk in self.sliding_window_chunks(
+                    art["body"], self.max_chars, self.overlap
+                ):
                     rows.append(
                         {
                             "chunk_id": chunk_id,
-                            "article_no": art["article_no"],
-                            "article_title": art["article_title"],
-                            "words": len(chunk.split()),
-                            "chars": len(chunk),
-                            "chunk_text": chunk,
+                            "article_no": art["article_no"], 
+                            "article_title": art["article_title"], 
+                            "chunk_text": chunk, 
                         }
                     )
                     chunk_id += 1
 
         df = pd.DataFrame(rows)
 
-        csv_path = self.out_dir / f"{self.out_prefix}_chunks.csv"
         jsonl_path = self.out_dir / f"{self.out_prefix}_chunks.jsonl"
 
-        df.to_csv(csv_path, index=False, encoding="utf-8-sig")
         with open(jsonl_path, "w", encoding="utf-8") as f:
             for _, row in df.iterrows():
                 f.write(json.dumps(row.to_dict(), ensure_ascii=False) + "\n")
 
-        print(f"✅ Đã xuất {len(df)} chunks vào:")
-        print(f" - {csv_path}")
         print(f" - {jsonl_path}")
 
-        return csv_path, jsonl_path, len(df)
-
-
+        return jsonl_path

@@ -1,0 +1,108 @@
+{
+  "sessions": {
+    "0c0c63c5-9ab2-481a-8137-aab68cd9df9b": {
+      "start_time": "2025-09-26T12:10:47.492177",
+      "message_count": 6
+    },
+    "293185a2-a2da-433a-9f49-17c8845e0f04": {
+      "start_time": "2025-09-26T12:14:13.278785",
+      "message_count": 0
+    },
+    "b6938014-50fb-47e3-a758-83ce890de007": {
+      "start_time": "2025-09-30T09:03:02.873707",
+      "message_count": 0
+    },
+    "8ac3023e-1d75-404f-b328-f5dd659f84e2": {
+      "start_time": "2025-09-30T14:54:07.625625",
+      "message_count": 0
+    },
+    "62bd5bc0-9c3e-4174-9d6f-356426d5eba1": {
+      "start_time": "2025-09-30T18:35:00.988903",
+      "message_count": 0
+    },
+    "9dd7401c-d201-4366-864c-4cdd6eef72b7": {
+      "start_time": "2025-09-30T18:42:52.338766",
+      "message_count": 0
+    },
+    "8511d594-df97-4f4d-94b3-d415309d6900": {
+      "start_time": "2025-09-30T19:15:07.180758",
+      "message_count": 0
+    },
+    "f0a6ac43-cdc6-46c9-a7c1-4c74180dab8b": {
+      "start_time": "2025-09-30T19:16:40.883885",
+      "message_count": 0
+    }
+  },
+  "messages": [
+    {
+      "session_id": "0c0c63c5-9ab2-481a-8137-aab68cd9df9b",
+      "message_type": "user",
+      "content": "nói tổng quan về chức nagnw của bạn đi",
+      "timestamp": "2025-09-26T12:10:55.034102",
+      "response_time_ms": null
+    },
+    {
+      "session_id": "0c0c63c5-9ab2-481a-8137-aab68cd9df9b",
+      "message_type": "assistant",
+      "content": "Tôi là trợ lý thông minh chuyên hỗ trợ về quy định và chính sách của trường, giúp giải đáp các thắc ...",
+      "timestamp": "2025-09-26T12:10:59.643630",
+      "response_time_ms": 4607
+    },
+    {
+      "session_id": "0c0c63c5-9ab2-481a-8137-aab68cd9df9b",
+      "message_type": "user",
+      "content": "nói về quy định đi",
+      "timestamp": "2025-09-26T12:11:19.057819",
+      "response_time_ms": null
+    },
+    {
+      "session_id": "0c0c63c5-9ab2-481a-8137-aab68cd9df9b",
+      "message_type": "assistant",
+      "content": "Quy định của Trường Đại học Mỏ - Địa chất về đào tạo đại học theo hệ thống tín chỉ bao gồm tổ chức đ...",
+      "timestamp": "2025-09-26T12:11:23.133526",
+      "response_time_ms": 4073
+    },
+    {
+      "session_id": "0c0c63c5-9ab2-481a-8137-aab68cd9df9b",
+      "message_type": "user",
+      "content": "điểm trúng tuyển",
+      "timestamp": "2025-09-26T12:12:25.658701",
+      "response_time_ms": null
+    },
+    {
+      "session_id": "0c0c63c5-9ab2-481a-8137-aab68cd9df9b",
+      "message_type": "assistant",
+      "content": "Điểm trúng tuyển không được đề cập cụ thể trong các văn bản cung cấp. Tuy nhiên, có quy định về điểm...",
+      "timestamp": "2025-09-26T12:12:29.211769",
+      "response_time_ms": 3552
+    }
+  ],
+  "questions": {
+    "nói tổng quan về chức nagnw của bạn đi": {
+      "question": "nói tổng quan về chức nagnw của bạn đi",
+      "count": 1,
+      "first_asked": "2025-09-26T12:10:59.643630",
+      "last_asked": "2025-09-26T12:10:59.643630",
+      "avg_response_time": 4607
+    },
+    "nói về quy định đi": {
+      "question": "nói về quy định đi",
+      "count": 1,
+      "first_asked": "2025-09-26T12:11:23.134524",
+      "last_asked": "2025-09-26T12:11:23.134524",
+      "avg_response_time": 4073
+    },
+    "điểm trúng tuyển": {
+      "question": "điểm trúng tuyển",
+      "count": 1,
+      "first_asked": "2025-09-26T12:12:29.212771",
+      "last_asked": "2025-09-26T12:12:29.212771",
+      "avg_response_time": 3552
+    }
+  },
+  "stats": {
+    "total_sessions": 8,
+    "total_messages": 6,
+    "total_questions": 3
+  }
+}

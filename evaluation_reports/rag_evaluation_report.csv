@@ -1,0 +1,23 @@
+﻿question,retrieved_docs_count,generated_answer,ground_truth,precision_at_k,recall_at_k,mrr,faithfulness,answer_relevancy,context_precision,response_time_ms
+Quy định về học phí của trường được đề cập thế nào?,5,"Quy định về học phí của Trường đại học Mỏ - Địa Chất được thông báo trước mỗi học kỳ cùng với lịch trình học, danh sách học phần, đề cương chi tiết và lịch đóng học phí. Nếu lớp học phần không đủ số lượng sinh viên đăng ký, lớp sẽ bị hủy hoặc sinh viên phải đóng học phí cao hơn để bù chi phí tổ chức lớp. Sinh viên có thể được chuyển sang lớp khác nếu có đề nghị và điều kiện phù hợp [doc#17, doc#21].
+
+Nguồn: [doc#17], [doc#52], [doc#27], [doc#6], [doc#21]",,0.0,0.0,0.0,1.0,1.0,0.5,5764.009952545166
+Điều kiện để được xét học bổng khuyến học là gì?,5,"Xin lỗi, tôi không tìm thấy thông tin về điều kiện xét học bổng khuyến học trong các văn bản quy định của trường được cung cấp.
+
+Nguồn: [doc#28], [doc#24], [doc#30], [doc#26], [doc#40]",,0.0,0.0,0.0,1.0,0.5,0.0,2396.573066711426
+Thủ tục đăng ký học phần hoặc chương trình thứ hai ra sao?,5,"Thủ tục đăng ký học chương trình thứ hai như sau: Sinh viên nộp đơn xin học chương trình thứ hai trước 2 tuần khi kết thúc học kỳ (năm học trước hoặc học kỳ 1) để bắt đầu học từ học kỳ tiếp theo. Phòng Đào tạo Đại học (ĐTĐH) sẽ thông báo kết quả vào tuần đầu của học kỳ mới. Sau khi có Quyết định của Hiệu trưởng, phòng ĐTĐH hỗ trợ sinh viên đăng ký môn học cho học kỳ đầu tiên; các học kỳ sau sinh viên tự đăng ký như bình thường [doc#28, doc#29].
+
+Nguồn: [doc#28], [doc#29], [doc#17], [doc#20], [doc#22]",,0.0,0.0,0.0,1.0,1.0,0.5,4596.959590911865
+Quy định về thi lại và học lại đối với sinh viên thế nào?,5,"Quy định về thi lại và học lại đối với sinh viên như sau:
+- Sinh viên có điểm học phần C, D+, D hoặc không bị buộc thôi học có thể đăng ký học lại để cải thiện điểm.
+- Sinh viên có học phần bắt buộc bị điểm F phải học lại cho đến khi đạt điểm tích lũy.
+- Học phần tự chọn bị điểm F có thể học lại hoặc đổi sang học phần tương đương.
+- Điểm thi chính thức được lấy theo điểm cao nhất trong các lần học.
+- Việc đăng ký học lại thực hiện như đăng ký học phần lần đầu.
+- Nếu học phần bắt buộc không còn mở lớp, có thể đề nghị học học phần thay thế.
+(Nguồn: [doc#22])
+
+Nguồn: [doc#27], [doc#50], [doc#22], [doc#23], [doc#35]",,0.0,0.0,0.0,1.0,1.0,0.5,3484.0900897979736
+Điều kiện để sinh viên được xét tốt nghiệp?,5,"Sinh viên được xét tốt nghiệp khi đáp ứng các điều kiện sau: không bị truy cứu trách nhiệm hình sự hoặc không bị kỷ luật đình chỉ học tập; tích lũy đủ số học phần và khối lượng chương trình đào tạo; điểm trung bình tích lũy toàn khóa từ 2,0 trở lên; thỏa mãn yêu cầu kết quả học tập nhóm học phần ngành và các điều kiện khác do Hiệu trưởng quy định; có chứng chỉ giáo dục quốc phòng - an ninh và hoàn thành học phần giáo dục thể chất; đạt chuẩn đầu ra ngoại ngữ và công nghệ thông tin theo quy định của Trường [doc#47].
+
+Nguồn: [doc#47], [doc#27], [doc#48], [doc#50], [doc#28]",,0.0,0.0,0.0,1.0,1.0,1.0,5067.88444519043
